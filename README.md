@@ -124,3 +124,4 @@ Duration scales with installed RAM and write speed, often several minutes per fe
 Magnet RAM Capture is a product of Magnet Forensics. Windows is a trademark of Microsoft Corporation. Feature names, dialog labels, and output formats belong to their respective owners and may change between releases.
 
 <!-- m:8d818547f1 -->
+
